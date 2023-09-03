@@ -1,6 +1,4 @@
-# Database json structures
-
-## tw_bots_quest -> TasksData
+# tw_bots_quest _TasksData_
 
 ### _**Reward item's:**_
 > Type: **json array**.
