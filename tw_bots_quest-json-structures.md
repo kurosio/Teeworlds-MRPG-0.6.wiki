@@ -1,7 +1,7 @@
 # Field _TasksData_
 
 ### **Array reward_items**
-> Fields:
+#### Fields
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 
@@ -16,7 +16,7 @@
 ```
 
 ### **Array required_items**
-> Fields:
+#### Fields
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 > * **?type** - type of item required. Might make a difference. **Show**, **Pickup**, **Default**. **_Default value: Default_**.
@@ -33,7 +33,7 @@
 ```
 
 ### **Array defeat_bots**
-> Fields:
+#### Fields
 > * **id** - botID from database **tw_bots_info**.
 > * **count** - required amount.
 
@@ -48,7 +48,7 @@
 ```
 
 ### _**Array move_to**_
-> Fields:
+#### Fields
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
 > * **?world_id** - worldID from database **enum_worlds**. **_Default value: world in which the bot is located is set_**.
