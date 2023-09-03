@@ -1,7 +1,10 @@
 # Field _TasksData_
 
 ### **Array reward_items**
-#### Fields
+#### _**Information**_
+> Reward structure. Upon completion of the dialog with the bot (1 step point), the specified items are given out.
+
+#### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 
@@ -15,8 +18,10 @@
 ]
 ```
 
+***
+
 ### **Array required_items**
-#### Fields
+#### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 > * **?type** - type of item required. Might make a difference. **Show**, **Pickup**, **Default**. **_Default value: Default_**.
@@ -32,8 +37,10 @@
 ]
 ```
 
+***
+
 ### **Array defeat_bots**
-#### Fields
+#### _**Fields**_
 > * **id** - botID from database **tw_bots_info**.
 > * **count** - required amount.
 
@@ -47,8 +54,10 @@
 ]
 ```
 
+***
+
 ### _**Array move_to**_
-#### Fields
+#### _**Fields**_
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
 > * **?world_id** - worldID from database **enum_worlds**. **_Default value: world in which the bot is located is set_**.
