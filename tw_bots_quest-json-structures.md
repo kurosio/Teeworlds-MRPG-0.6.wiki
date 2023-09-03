@@ -1,6 +1,6 @@
 # tw_bots_quest _TasksData_
 
-### _**Reward item's:**_
+### _**reward_items - array**_
 > Type: **json array**.
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
@@ -16,7 +16,7 @@
 ]
 ```
 
-### _**Required item's:**_
+### _**required_items - array**_
 > Type: **json array**.
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
@@ -34,7 +34,7 @@
 ]
 ```
 
-### _**Requied defeat:**_
+### _**defeat_bots - array**_
 > Type: **json array**.
 > Fields:
 > * **id** - botID from database **tw_bots_info**.
@@ -50,7 +50,7 @@
 ]
 ```
 
-### _**Required move's:**_
+### _**move_to - array**_
 > Type: **json array**.
 > Fields:
 > * **x** - position by **X**.
