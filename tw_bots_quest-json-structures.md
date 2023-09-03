@@ -21,6 +21,9 @@
 ***
 
 ### **Array required_items**
+#### _**Information**_
+> Required structure. Upon completion of the dialog with the bot (1 step point), the specified items are will be required depending on the type.
+
 #### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
@@ -40,6 +43,9 @@
 ***
 
 ### **Array defeat_bots**
+#### _**Information**_
+> Defeat structure. List of required defeat over bots. To complete the step point.
+
 #### _**Fields**_
 > * **id** - botID from database **tw_bots_info**.
 > * **count** - required amount.
@@ -57,6 +63,9 @@
 ***
 
 ### _**Array move_to**_
+#### _**Information**_
+> Move structure. It will take passing dots to complete a step point's.
+
 #### _**Fields**_
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
