@@ -1,11 +1,11 @@
 # Field _TasksData_
 
-### _**reward_items - array**_
+### **- reward_items (json array)**
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 
-**Examples:**
+_**Examples:**_
 ```json
 "reward_items": [
   {
@@ -15,13 +15,13 @@
 ]
 ```
 
-### _**required_items - array**_
+### **- required_items (json array)**
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
 > * **?type** - type of item required. Might make a difference. **Show**, **Pickup**, **Default**. **_Default value: Default_**.
 
-**Examples:**
+_**Examples:**_
 ```json
 "required_items": [
   {
@@ -32,12 +32,12 @@
 ]
 ```
 
-### _**defeat_bots - array**_
+### **- defeat_bots (json array)**
 > Fields:
 > * **id** - botID from database **tw_bots_info**.
 > * **count** - required amount.
 
-**Examples:**
+_**Examples:**_
 ```json
 "defeat_bots": [
   {
@@ -47,7 +47,7 @@
 ]
 ```
 
-### _**move_to - array**_
+### _**- move_to (json array)**_
 > Fields:
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
@@ -58,8 +58,7 @@
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?text** - send a chat msg to the player upon completion of a point.
 
-
-**Examples:**
+_**Examples:**_
 ```json
 "move_to": [
   {
