@@ -1,6 +1,6 @@
 # Field _TasksData_
 
-### **- reward_items (json array)**
+### **- Array reward_items**
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
@@ -15,7 +15,7 @@
 ]
 ```
 
-### **- required_items (json array)**
+### **Array required_items**
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
@@ -32,7 +32,7 @@
 ]
 ```
 
-### **- defeat_bots (json array)**
+### **Array defeat_bots**
 > Fields:
 > * **id** - botID from database **tw_bots_info**.
 > * **count** - required amount.
@@ -47,7 +47,7 @@
 ]
 ```
 
-### _**- move_to (json array)**_
+### _**Array move_to**_
 > Fields:
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
