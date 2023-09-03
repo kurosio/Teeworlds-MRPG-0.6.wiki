@@ -62,7 +62,7 @@
 
 ***
 
-### _**Array move_to**_
+### **Array move_to**
 #### _**Information**_
 > Move structure. It will take passing dots to complete a step point's.
 
