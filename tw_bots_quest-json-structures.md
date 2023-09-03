@@ -1,6 +1,6 @@
 # Field _TasksData_
 
-### **- Array reward_items**
+### **Array reward_items**
 > Fields:
 > * **id** - itemID from database **tw_items_list**.
 > * **count** - required amount.
