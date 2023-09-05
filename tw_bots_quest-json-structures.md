@@ -71,7 +71,7 @@
 > * **y** - position by **Y**.
 > * **?world_id** - worldID from database **enum_worlds**. **_Default value: world in which the bot is located is set_**.
 > * **?step** - is set ordered through required steps, in the unordered case the steps will be ignored. **_Default value: 1_**.
-> * **?give_item_id** - itemID from database **tw_items_list**. Get an item at the end of a move point.
+> * **?pick_up_item_id** - itemID from database **tw_items_list**. Get an item at the end of a move point.
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?text** - send a chat msg to the player upon completion of a point.
@@ -100,7 +100,7 @@
   {
     "x": 5891,
     "y": 7505,
-    "give_item_id": 11,
+    "pick_up_item_id": 11,
     "use_in_chat": "pick up"
   },
   {
@@ -108,7 +108,7 @@
     "world_id": 2,
     "x": 5600,
     "y": 7605,
-    "collect_item_id": 13
+    "pick_up_item_id": 13
   }
 ]
 ```
