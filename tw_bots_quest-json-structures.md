@@ -71,10 +71,8 @@
 > * **y** - position by **Y**.
 > * **?world_id** - worldID from database **enum_worlds**. **_Default value: world in which the bot is located is set_**.
 > * **?step** - is set ordered through required steps, in the unordered case the steps will be ignored. **_Default value: 1_**.
-> * **?pick_up_item** - Pick up an item when reaching a location by action.
-> * **?pick_up_item.id** - object ID from database **tw_items_list**.
-> * **??pick_up_item.count** - quantity to be pick up. **_Default value: 1_**.
-
+> * **?pick_up_item** - Pick up an item when reaching a location by action. It's **JSON Object Item data**
+> * **?required_item** - Required item for complection. It's **JSON Object Item data**
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?text** - send a chat msg to the player upon completion of a point.
@@ -105,7 +103,8 @@
     "y": 7505,
     "pick_up_item":
     {
-      "id": 29
+      "id": 29,
+      "enchant": 5
     },
     "use_in_chat": "pick up"
   },
@@ -117,7 +116,7 @@
     "pick_up_item":
     {
       "id": 13,
-      "count": 20
+      "value": 20
     }
   }
 ]
