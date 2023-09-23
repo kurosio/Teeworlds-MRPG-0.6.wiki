@@ -76,6 +76,7 @@
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?text** - send a chat msg to the player upon completion of a point.
+> * **?move_to_finish_quest_step_by_end** = try finish quest step by end move to. **_Default value: false_**.
 
 #### _**Examples**_
 ```json
@@ -119,6 +120,7 @@
       "value": 20
     }
   }
-]
+],
+"move_to_finish_quest_step_by_end": true
 ```
 **_Everything can be merged into a single JSON object for multi task._**
