@@ -84,7 +84,7 @@
     "step": 1,
     "x": 5690,
     "y": 6353,
-    "text": "You surveyed the area and saw a suspicious spot a little further away."
+    "end_text": "You surveyed the area and saw a suspicious spot a little further away."
   },
   {
     "x": 5962,
