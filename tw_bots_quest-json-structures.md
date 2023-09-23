@@ -96,7 +96,7 @@
     "x": 9791,
     "y": 8561,
     "use_in_chat": "popa",
-    "text": "You pochesali popky."
+    "end_text": "You pochesali popky."
   },
   {
     "x": 5891,
