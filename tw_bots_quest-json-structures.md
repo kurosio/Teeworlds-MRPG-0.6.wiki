@@ -75,7 +75,7 @@
 > * **?required_item** - Required item for complection. It's **JSON Object Item data**
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
-> * **?text** - send a chat msg to the player upon completion of a point.
+> * **?end_text** - send a chat msg to the player upon completion of a point.
 > * **?finish_quest_step_by_end** - finish quest step by end move to, will automatically move to the last step. **_Default value: false_**.
 
 #### _**Examples**_
