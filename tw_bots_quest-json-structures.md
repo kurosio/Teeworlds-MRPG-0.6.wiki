@@ -78,12 +78,12 @@
 > * **?end_text** - send a chat msg to the player upon completion of a point.
 
 #### _**Element**_
-> * **?move_to_completes_step** - finish quest step by end move to. **_Default value: false_**.
+> * **?move_to_completes_quest_step** - finish quest step by end move to. **_Default value: false_**.
 
 #### _**Examples**_
 ```json
 
-"move_to_completes_step": true,
+"move_to_completes_quest_step": true,
 "move_to": [
   {
     "step": 1,
