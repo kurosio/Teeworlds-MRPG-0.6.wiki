@@ -76,10 +76,14 @@
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?end_text** - send a chat msg to the player upon completion of a point.
-> * **?finish_quest_step_by_end** - finish quest step by end move to, will automatically move to the last step. **_Default value: false_**.
+
+#### _**Element**_
+> * **?move_to_completes_step** - finish quest step by end move to. **_Default value: false_**.
 
 #### _**Examples**_
 ```json
+
+"move_to_completes_step": true,
 "move_to": [
   {
     "step": 1,
@@ -107,8 +111,7 @@
       "id": 29,
       "enchant": 5
     },
-    "use_in_chat": "pick up",
-    "finish_quest_step_by_end": true
+    "use_in_chat": "pick up"
   },
   {
     "step": 3,
