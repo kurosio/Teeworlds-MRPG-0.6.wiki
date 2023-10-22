@@ -82,7 +82,7 @@
 > * **?defeat_mob** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
 
 #### _**defeat_mob - structure**_
-> * **defeat_mob.bot_id** - botID from database **tw_bots_info**.
+> * **defeat_mob.id** - botID from database **tw_bots_info**.
 > * **?defeat_mob.attribute_power** - attribute multiplier power. **_Default value: 10_**.
 > * **?defeat_mob.attribute_spread** - attribute_spread. **_Default value: 0_**.
 
@@ -95,7 +95,7 @@
     "y": 8465,
     "defeat_mob": 
     {
-        "bot_id": 19,
+        "id": 19,
         "attribute_power": 800,
         "attribute_spread": 0
     }
