@@ -88,18 +88,18 @@
 
 ##### _**Example**_
 ```json
-  "move_to": [
+"move_to": [
+{
+    "step": 1,
+    "x": 7606,
+    "y": 8465,
+    "defeat_mob": 
     {
-      "step": 1,
-      "x": 7606,
-      "y": 8465,
-      "defeat_mob": {
         "bot_id": 19,
         "attribute_power": 800,
         "attribute_spread": 0
-      }
     }
-  ]
+}]
 ```
 
 #### _**Examples**_
