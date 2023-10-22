@@ -66,6 +66,9 @@
 #### _**Information**_
 > Move structure. It will take passing dots to complete a step point's.
 
+#### _**Element**_
+> * **?move_to_completes_quest_step** - finish quest step by end move to. **_Default value: false_**.
+
 #### _**Fields**_
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
@@ -76,9 +79,30 @@
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?use_in_chat** - end the point after using the chat with the set text.
 > * **?end_text** - send a chat msg to the player upon completion of a point.
+> * **?defeat_mob** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
 
-#### _**Element**_
-> * **?move_to_completes_quest_step** - finish quest step by end move to. **_Default value: false_**.
+#### _**defeat_mob - structure**_
+> * **defeat_mob.bot_id** - botID from database **tw_bots_info**.
+> * **?defeat_mob.attribute_power** - attribute multiplier power. **_Default value: 10_**.
+> * **?defeat_mob.attribute_spread** - attribute_spread. **_Default value: 0_**.
+
+##### _**Example**_
+```json
+{
+  "move_to": [
+    {
+      "step": 1,
+      "x": 7606,
+      "y": 8465,
+      "defeat_mob": {
+        "bot_id": 19,
+        "attribute_power": 800,
+        "attribute_spread": 0
+      }
+    }
+  ]
+}
+```
 
 #### _**Examples**_
 ```json
