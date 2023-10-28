@@ -6,14 +6,18 @@
 
 #### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
-> * **count** - required amount.
+> * **value** - required amount.
+> * **enchant** - enchant level.
+> * **durability** - durability point.
 
-#### _**Examples**_
+#### _**Example**_
 ```json
 "reward_items": [
   {
     "id": 1,
-    "count": 1
+    "value": 1,
+    "enchant": 1,
+    "durability": 100
   }
 ]
 ```
@@ -26,15 +30,17 @@
 
 #### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
-> * **count** - required amount.
+> * **value** - required amount.
+> * **enchant** - enchant level.
+> * **durability** - durability point.
 > * **?type** - type of item required. Might make a difference. **Show**, **Pickup**, **Default**. **_Default value: Default_**.
 
-#### _**Examples**_
+#### _**Example**_
 ```json
 "required_items": [
   {
     "id": 1,
-    "count": 1,
+    "value": 1,
     "type": "pickup"
   }
 ]
@@ -48,14 +54,14 @@
 
 #### _**Fields**_
 > * **id** - botID from database **tw_bots_info**.
-> * **count** - required amount.
+> * **value** - required amount.
 
-#### _**Examples**_
+#### _**Example**_
 ```json
 "defeat_bots": [
   {
     "id": 1,
-    "count": 10
+    "value": 10
   }
 ]
 ```
@@ -77,9 +83,9 @@
 > * **?pick_up_item** - Pick up an item when reaching a location by action. It's **JSON Object Item data**
 > * **?required_item** - Required item for complection. It's **JSON Object Item data**
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
-> * **?use_in_chat** - end the point after using the chat with the set text.
-> * **?end_text** - send a chat msg to the player upon completion of a point.
+> * **?completion_text** - send a chat msg to the player upon completion of a point.
 > * **?defeat_mob** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
+> * **?interactive** - interactivity with the position using the mouse.
 
 #### _**defeat_mob - structure**_
 > * **defeat_mob.id** - botID from database **tw_bots_info**.
@@ -102,7 +108,27 @@
 }]
 ```
 
-#### _**Examples**_
+#### _**interactive - structure**_
+> * **interactive.x** - position by **X**.
+> * **interactive.y** - position by **Y**.
+
+##### _**Example**_
+```json
+"move_to": [
+{
+    "step": 1,
+    "x": 7606,
+    "y": 8465,
+    "interactive": 
+    {
+        "x": 7785,
+        "y": 8101
+    },
+    "completion_text": "You have examined a suspicious statue!"
+}]
+```
+
+#### _**Example of a ready move_to**_
 ```json
 
 "move_to_completes_quest_step": true,
@@ -111,7 +137,7 @@
     "step": 1,
     "x": 5690,
     "y": 6353,
-    "end_text": "You surveyed the area and saw a suspicious spot a little further away."
+    "completion_text": "You surveyed the area and saw a suspicious spot a little further away."
   },
   {
     "x": 5962,
@@ -123,7 +149,7 @@
     "x": 9791,
     "y": 8561,
     "use_in_chat": "popa",
-    "end_text": "You pochesali popky."
+    "completion_text": "You pochesali popky."
   },
   {
     "x": 5891,
@@ -133,7 +159,11 @@
       "id": 29,
       "enchant": 5
     },
-    "use_in_chat": "pick up"
+    "interactive": {
+        "x": 7785,
+        "y": 8101
+    },
+    "completion_text": "You have examined a suspicious statue!"
   },
   {
     "step": 3,
