@@ -78,7 +78,7 @@
 #### _**Fields**_
 > * **x** - position by **X**.
 > * **y** - position by **Y**.
-> * **?task_self_name** - sets the common name of the task. In the case of repeated ones, they are stacked. **_Default value: Demands a bit of action_**.
+> * **?task_name** - sets the common name of the task. In the case of repeated ones, they are stacked. **_Default value: Demands a bit of action_**.
 > * **?world_id** - worldID from database **enum_worlds**. **_Default value: world in which the bot is located is set_**.
 > * **?step** - is set ordered through required steps, in the unordered case the steps will be ignored. **_Default value: 1_**.
 > * **?pick_up_item** - Pick up an item when reaching a location by action. It's **JSON Object Item data**
@@ -153,6 +153,7 @@
     "completion_text": "You pochesali popky."
   },
   {
+    "task_name": "Find and pick up board",
     "x": 5891,
     "y": 7505,
     "pick_up_item":
