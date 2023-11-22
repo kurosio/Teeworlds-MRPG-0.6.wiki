@@ -86,13 +86,13 @@
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
 > * **?cooldown** - add timer for cooldown complete. **_Default value: 0_**.
 > * **?completion_text** - send a chat msg to the player upon completion of a point.
-> * **?defeat_mob** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
+> * **?defeat_bot** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
 > * **?interactive** - interactivity with the position using the mouse.
 
-#### _**defeat_mob - structure**_
-> * **defeat_mob.id** - botID from database **tw_bots_info**.
-> * **?defeat_mob.attribute_power** - attribute multiplier power. **_Default value: 10_**.
-> * **?defeat_mob.attribute_spread** - attribute_spread. **_Default value: 0_**.
+#### _**defeat_bot - structure**_
+> * **defeat_bot.id** - botID from database **tw_bots_info**.
+> * **?defeat_bot.attribute_power** - attribute multiplier power. **_Default value: 10_**.
+> * **?defeat_bot.attribute_spread** - attribute_spread. **_Default value: 0_**.
 
 ##### _**Example**_
 ```json
