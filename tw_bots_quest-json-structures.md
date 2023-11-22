@@ -1,8 +1,8 @@
 # _TasksData_ Field 
 
-### **Array reward_items**
+### **Array pick_up_item**
 #### _**Information**_
-> Reward structure. Upon completion of the dialog with the bot (1 step point), the specified items are given out.
+> Pick up structure. Upon completion of the dialog with the bot (1 step point), the specified items are given out.
 
 #### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
@@ -12,7 +12,7 @@
 
 #### _**Example**_
 ```json
-"reward_items": [
+"pick_up_item": [
   {
     "id": 1,
     "value": 1,
@@ -24,7 +24,7 @@
 
 ***
 
-### **Array required_items**
+### **Array required_item**
 #### _**Information**_
 > Required structure. Upon completion of the dialog with the bot (1 step point), the specified items are will be required depending on the type.
 
@@ -37,7 +37,7 @@
 
 #### _**Example**_
 ```json
-"required_items": [
+"required_item": [
   {
     "id": 1,
     "value": 1,
