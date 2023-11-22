@@ -1,8 +1,8 @@
 # _TasksData_ Field 
 
-### **Array pick_up_item**
+### **Array reward_items**
 #### _**Information**_
-> Pick up structure. Upon completion of the dialog with the bot (1 step point), the specified items are given out.
+> Reward items structure. Upon completion of the dialog with the bot (1 step point), the specified items are given out.
 
 #### _**Fields**_
 > * **id** - itemID from database **tw_items_list**.
@@ -12,7 +12,7 @@
 
 #### _**Example**_
 ```json
-"pick_up_item": [
+"reward_items": [
   {
     "id": 1,
     "value": 1,
@@ -24,7 +24,7 @@
 
 ***
 
-### **Array required_item**
+### **Array required_items**
 #### _**Information**_
 > Required structure. Upon completion of the dialog with the bot (1 step point), the specified items are will be required depending on the type.
 
@@ -37,7 +37,7 @@
 
 #### _**Example**_
 ```json
-"required_item": [
+"required_items": [
   {
     "id": 1,
     "value": 1,
@@ -84,6 +84,7 @@
 > * **?pick_up_item** - Pick up an item when reaching a location by action. It's **JSON Object Item data**
 > * **?required_item** - Required item for complection. It's **JSON Object Item data**
 > * **?navigator** - add a navigator to move to a point. **_Default value: true_**.
+> * **?cooldown** - add timer for cooldown complete. **_Default value: 0_**.
 > * **?completion_text** - send a chat msg to the player upon completion of a point.
 > * **?defeat_mob** - to create a personalized quest mob zone. But disables **pick_up_item**, **required_item**, **use_in_chat** field.
 > * **?interactive** - interactivity with the position using the mouse.
