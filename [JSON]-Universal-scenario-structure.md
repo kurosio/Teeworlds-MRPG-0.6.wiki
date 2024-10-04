@@ -1,8 +1,8 @@
-# _Scenario Steps_ Field 
+# _Scenario Steps_ Field
 
 ### **Array steps**
 #### _**Information**_
-> The scenario steps structure describes sequential actions that are executed in the game, such as displaying messages, teleporting, using emotions, controlling the camera, and checking quest states.
+> The scenario steps structure describes sequential actions that are executed in the game, such as displaying messages, teleporting, using emotions, controlling the camera, and checking quest states. These steps are wrapped in specific quest events such as receiving a task, completing a task, or ending the interaction with the quest.
 
 #### _**Fields**_
 > * **action** - required field, specifying the type of action. Possible values: `"message"`, `"emote_message"`, `"teleport"`, `"fixed_cam"`, `"check_quest_accepted"`, `"check_quest_completed"`, `"reset_quest"`.
@@ -141,7 +141,6 @@
 ```
 
 ### Example JSON for a scenario:
-
 ```json
 {
   "steps": [
@@ -195,12 +194,58 @@
 }
 ```
 
----
+# _Scenario Steps_ Field with Quest Wrapping
 
-### Structure Features:
-- **Steps**: Each step in the scenario describes a single action. These steps are executed sequentially, starting from the first one.
-- **Delay**: The `delay` field allows specifying a wait time before the action is executed, which is useful for creating smooth transitions between actions.
-- **Flexibility**: The structure can be easily extended to support new action types. For example, additional actions such as interacting with objects or attacking enemies can be added.
-- **Parameterization**: Each action type has its unique parameters (e.g., `teleport` uses coordinates, `message` uses text), making it easy to customize the scenario for different game needs.
+### Example JSON for a quest scenario:
 
-Now you have a complete description of the JSON structure for scenario steps, including examples, which greatly simplifies the process of creating and managing in-game events through JSON.
+```json
+{
+  "on_recieve_task": {
+    "steps": [
+      {
+        "action": "message",
+        "delay": 100,
+        "text": "You have received a new task!"
+      },
+      {
+        "action": "teleport",
+        "delay": 200,
+        "position": {
+          "x": 120.0,
+          "y": 340.0
+        },
+        "text": "Let's begin the task!"
+      }
+    ]
+  },
+  "on_complete_task": {
+    "steps": [
+      {
+        "action": "message",
+        "delay": 100,
+        "text": "Congratulations, you have completed the task!"
+      },
+      {
+        "action": "check_quest_completed",
+        "delay": 0,
+        "quest_id": 1
+      }
+    ]
+  },
+  "on_end": {
+    "steps": [
+      {
+        "action": "message",
+        "delay": 100,
+        "text": "Thank you for completing the quest!"
+      }
+    ]
+  }
+}
+```
+
+#### _**Quest Wrapping**_
+> Quest scenarios are wrapped inside the following keys:
+> * **on_recieve_task** - Actions triggered when the player receives the quest dialog task.
+> * **on_complete_task** - Actions triggered when the player completes the quest dialog task.
+> * **on_end** - Actions triggered when the quest ends or the dialog concludes end.
