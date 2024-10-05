@@ -234,3 +234,77 @@
 > * **on_end** - Actions triggered when the quest ends or the dialog concludes.
 
 ---
+
+Here’s the expanded description for the item event scenario, similar to the structure you provided. This handles events like receiving an item, losing it, equipping it, and unequipping it.
+
+---
+
+# _Item Event Scenario_ Field with Event Wrapping
+
+### **Event Wrapping Example**
+
+```json
+{
+  "on_event_got": {
+    "steps": [
+      {
+        "action": "game_message",
+        "delay": 100,
+        "chat": "You have received a new item!",
+        "broadcast": "A powerful artifact has been added to your inventory.",
+        "emote": 3,
+        "emoticon": 5
+      }
+    ]
+  },
+  "on_event_lost": {
+    "steps": [
+      {
+        "action": "game_message",
+        "delay": 100,
+        "chat": "You have lost an important item!",
+        "broadcast": "An artifact was lost from your inventory."
+      }
+    ]
+  },
+  "on_event_equip": {
+    "steps": [
+      {
+        "action": "game_message",
+        "delay": 200,
+        "chat": "You have equipped the item.",
+        "broadcast": "You are now equipped with a new artifact.",
+        "emote": 2,
+        "emoticon": 3
+      },
+      {
+        "action": "teleport",
+        "delay": 300,
+        "position": {
+          "x": 500.0,
+          "y": 600.0
+        },
+        "text": "Teleporting to a safe zone after equipping the artifact."
+      }
+    ]
+  },
+  "on_event_unequip": {
+    "steps": [
+      {
+        "action": "game_message",
+        "delay": 100,
+        "broadcast": "You have unequipped the artifact."
+      }
+    ]
+  }
+}
+```
+
+#### _**Event Wrapping**_
+> Item event scenarios are wrapped inside the following keys:
+> * **on_got** - Actions triggered when the player receives the item.
+> * **on_lost** - Actions triggered when the player loses the item.
+> * **on_equip** - Actions triggered when the player equips the item.
+> * **on_unequip** - Actions triggered when the player unequips the item.
+
+---
