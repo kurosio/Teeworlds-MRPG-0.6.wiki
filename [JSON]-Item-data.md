@@ -25,6 +25,7 @@ The harvesting context structure defines the properties associated with harvesti
 The potion context structure defines the properties related to potions, specifically healing and mana potions. This includes the potion's value and recast time.
 
 **Fields**  
+- **effect** - (required) the value of the effect. Default value: 0.  
 - **value** - (required) the value of the potion. Default value: 0.  
 - **recast** - (required) the recast time for using the potion. Default value: 0.  
 
@@ -32,6 +33,7 @@ The potion context structure defines the properties related to potions, specific
 ```json
 {
   "potion": {
+    "effect": "TinyHP",
     "value": 50,
     "recast": 5
   }
