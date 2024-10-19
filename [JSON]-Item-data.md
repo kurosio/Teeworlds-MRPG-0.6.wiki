@@ -68,8 +68,6 @@ The random box structure defines a collection of used items that can be randomly
 }
 ```
 
----
+## Also supports scenario events
 
-### Conclusion
-
-These JSON structures are used to initialize various contexts in the game related to harvesting ores and plants, managing healing and mana potions, and handling used items in random boxes. Ensure that any modifications to the JSON structure are handled correctly in the corresponding code.
+[Universal scenario structure](https://github.com/kurosio/Teeworlds-MRPG-0.6/wiki/%5BJSON%5D-Universal-scenario-structure#item-event-scenario-field-with-event-wrapping)
