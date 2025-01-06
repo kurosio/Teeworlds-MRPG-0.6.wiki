@@ -101,7 +101,7 @@
     "step": 1,
     "x": 7606,
     "y": 8465,
-    "defeat_mob": 
+    "defeat_bot": 
     {
         "id": 19,
         "attribute_power": 800,
