@@ -70,7 +70,7 @@ Gathering nodes are specific points on the map where players can harvest resourc
 **Example usage:**
 ```
 #node_ore 1 "Low ore node" 25 10 "[56/5.5],[55/15.7],[54/25.1],[50/80.2]"
-#node_plant 2 "Plant Node" 2 50 "200/0.7 201/0.2"
+#node_plant 2 "Plant Node" 2 50 "[200/0.7],[201/0.2]"
 ```
 ![{F21086BE-2AAD-418D-B491-5D59F6F9DE28}](https://github.com/user-attachments/assets/216d6c7f-c839-4e85-84e3-3fb8d4be6ffe)
 
